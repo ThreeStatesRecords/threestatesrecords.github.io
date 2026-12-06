@@ -188,7 +188,19 @@ In-Progress: [12/65]
 + [Wáng Lǎng 王朗](1wei/13.qmd#wanglang)
     + [son Wáng Sù 王肅](1wei/13.qmd#wangsu)
 
-14. Chéng Yù, Guō Jiā, Dǒng Zhāo, Liú Yè, Jiǎng Jì, Liú Fàng (Sūn Zī)
+### 14 Biographies of Chéng, Guō, Dǒng, Liú, Jiǎng, Liú
+
++ [Chéng Yù 程昱](1wei/14.qmd#chengyu)
+    + [grandson Chéng Xiǎo 程曉](1wei/14.qmd#chengxiao)
++ [Guō Jiā 郭嘉](1wei/14.qmd#guojia)
++ [Dǒng Zhāo 董昭](1wei/14.qmd#dongzhao)
++ [Liú Yè 劉曄](1wei/14.qmd#liuye)
+    + [son Liú Táo 劉陶](1wei/14.qmd#liutao)
++ [Jiǎng Jì 蔣濟](1wei/14.qmd#jiangji)
++ [Liú Fàng 劉放](1wei/14.qmd#liufang)
+    + [Sūn Zī 孫資](1wei/14.qmd#sunzi)
+
+
 15. Liú Fǔ, Sīmǎ Lǎng, Liáng Xí, Zhāng Jì, Wēn Huī, Jiǎ Kuí (Chōng)
 16. Rén Jùn, Sū Zé, Dù Jī, Zhèng Hún, Cāng Cí
 17. Zhāng Liáo, Yuè Jìn, Yú Jīn, Zhāng Hé, Xǔ Huǎng (Zhū Líng)
