@@ -335,6 +335,7 @@ Hé Shào made a biography for [Xún] Càn's stating: [Xún] Càn appellation F�
 :::
 :::
 
+::: {.callout-note appearance="minimal"}
 ::: {.columns}
 ::: {.column width="70%"}
 <a href="#source-15" id="annotation-15">[15]</a> Xún-shì Jiāzhuàn states: [Xún] Jūn appellation Wēnbó was Feather Forest Right Oversser, early died.
@@ -345,6 +346,7 @@ Hé Shào made a biography for [Xún] Càn's stating: [Xún] Càn appellation F�
 :::
 ::: {.column width="25%"}
 〔三〕　荀氏家傳曰：頵字溫伯，為羽林右監，早卒。頵子崧，字景猷。晉陽秋稱崧少有志操，雅好文學，孝義和愛，在朝恪勤，位至左右光祿大夫、開府儀同三司。崧子羨，字令則，清和有才。尚公主，少歷顯位，年二十八為北中郎將，徐、兗二州刺史，假節都督徐、兗、青三州諸軍事。在任十年，遇疾解職，卒於家，追贈驃騎將軍。羨孫伯子，今御史中丞也。
+:::
 :::
 :::
 
