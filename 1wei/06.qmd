@@ -313,7 +313,7 @@ Zhāng Fán's Hàn jì states: [Dǒng] Zhuó clapped his hands and said to Huán
 ::: {.column width="5%"}
 :::
 ::: {.column width="25%"}
-橫音光。
+〔橫音光。〕
 :::
 :::
 :::
@@ -837,7 +837,7 @@ Following Official Jū Shòu <a href="#annotation-B" id="source-B">[B]</a> persu
 ::: {.column width="5%"}
 :::
 ::: {.column width="25%"}
-沮音葅。
+〔沮音葅。〕
 :::
 :::
 :::

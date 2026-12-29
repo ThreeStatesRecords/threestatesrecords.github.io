@@ -717,7 +717,7 @@ Third Moon, settled the calendar change of the year to Mèng Summer Fourth Moon 
 ::: {.column width="5%"}
 :::
 ::: {.column width="25%"}
-茌音仕狸反。
+〔茌音仕狸反。〕
 :::
 :::
 :::
@@ -829,7 +829,7 @@ Winter, Tenth Moon [237 Oct 7 – Nov 4], Dīngwèi [237 Oct 19], the Moon cross
 ::: {.column width="5%"}
 :::
 ::: {.column width="25%"}
-邔音其己反。
+〔邔音其己反。〕
 :::
 :::
 :::
@@ -899,7 +899,7 @@ Sixth Moon [238 May 31 – Jun 28], abolished Yúyáng prefecture’s Húnú cou
 ::: {.column width="5%"}
 :::
 ::: {.column width="25%"}
-洨音胡交反。虹音絳。
+〔洨音胡交反。虹音絳。〕
 :::
 :::
 :::

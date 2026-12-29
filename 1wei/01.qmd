@@ -516,7 +516,7 @@ Hēishān bandits Yú Dú, Bái Rào, Suī Gù and others <a href="#annotation-A
 ::: {.column width="5%"}
 :::
 ::: {.column width="25%"}
-眭，申隨反。
+〔眭，申隨反。〕
 :::
 :::
 :::
@@ -1687,7 +1687,7 @@ The Three Prefectures Wūhuán took advantage of the chaos of Heaven’s Under, 
 ::: {.column width="5%"}
 :::
 ::: {.column width="25%"}
-泒音孤。
+〔泒音孤〕
 :::
 :::
 :::
@@ -1700,7 +1700,7 @@ The Three Prefectures Wūhuán took advantage of the chaos of Heaven’s Under, 
 ::: {.column width="5%"}
 :::
 ::: {.column width="25%"}
-泃音句
+〔泃音句。〕
 :::
 :::
 :::
